@@ -82,14 +82,20 @@
   <div class="wrap">
     <a class="back" href="./">&larr; Arrows</a>
     <h1>Privacy Policy</h1>
-    <div class="meta">Arrows · Last updated August 8, 2026</div>
+    <div class="meta">Arrows · Last updated August 9, 2026</div>
 
     <div class="card">
-      <strong>In short:</strong> Arrows has no account, no login, and no server of its own. Your
-      progress lives on your phone. The app does use two Google services — Firebase Analytics to
-      count how levels are going, and AdMob for the optional "watch an ad for an extra heart"
-      video — and those are the only things that send anything off your device. Everything below
-      spells out exactly what they see.
+      <strong>In short:</strong> your puzzle progress lives on your phone and is never uploaded.
+      There is <strong>one</strong> optional feature that involves an account — the leaderboard,
+      which asks you to sign in with Google so your times can be shown next to a name you choose.
+      Everything else works signed out, and nothing is sent until you ask for it. Beyond that the
+      app uses Firebase Analytics to count how levels are going and AdMob for the optional "watch
+      an ad for an extra heart" video. Everything below spells out exactly what each one sees.
+    </div>
+
+    <div class="card">
+      <strong>Want your account gone?</strong> Settings → Delete account inside the app, or see
+      <a href="./delete.html">Delete your account</a> for the full details of what is removed.
     </div>
 
     <h2>Who this policy covers</h2>
@@ -103,8 +109,8 @@
     <p>
       Your progress is saved locally on your phone and nowhere else: which levels you've
       finished, stars, best times, your streak and freeze tokens, achievements, and your settings
-      (sound, haptics, reduced motion, reminders, theme). There is no account, so this data is not
-      tied to a name, an email, or any identifier you gave us — because you never gave us one.
+      (sound, haptics, reduced motion, reminders, theme). This stays on the device even if you
+      sign in — signing in does not upload your save, and signing out does not delete it.
     </p>
     <p>
       Uninstalling the app removes all of this. If Android's own backup feature is turned on for
@@ -113,18 +119,66 @@
       Android and your Google account settings, not by Arrows.
     </p>
 
+    <h2>Signing in, and the leaderboard</h2>
+    <p>
+      The game is fully playable without an account, forever. There is no sign-in screen at
+      launch and no account is created quietly in the background. Signing in happens in exactly
+      one place: opening the <strong>Leaderboard</strong> and choosing to sign in with Google.
+    </p>
+    <p>When you do, this is what exists:</p>
+    <ul>
+      <li>
+        <strong>Your Google sign-in.</strong> Google confirms who you are and gives the app an
+        account identifier. Google Firebase Authentication holds that identifier along with the
+        email address on the account. The app itself never reads or displays your email, and
+        never asks for your contacts, photos or anything else on your Google account.
+      </li>
+      <li>
+        <strong>A display name you choose.</strong> This is a nickname, not your real name — you
+        type whatever you like, and it is the only thing other players see. It is public: anyone
+        who opens a leaderboard can see it. Do not use anything you would not want shown publicly.
+        You can change it twice per 30 days from Settings.
+      </li>
+      <li>
+        <strong>Your times and totals.</strong> Your best time on a board, and how many levels
+        and stars you have, so you can be ranked. Nothing else about your play is uploaded.
+      </li>
+    </ul>
+    <p>
+      This is stored in Google Cloud Firestore under the account identifier. It is sent over
+      HTTPS. It is not sold, not shared with advertisers, and not used to build a profile of you.
+      The only place it is shown is the leaderboard itself.
+    </p>
+    <p>
+      If you sign in for the first time on a phone you have already been playing on, your
+      existing best times are uploaded once so the board reflects what you have actually done.
+      Those times stay attached to that first account: signing in with a different Google
+      account on the same phone will not move them, and that second account starts from nothing.
+    </p>
+    <p>
+      <strong>Display names are moderated.</strong> Offensive names are rejected when you try to
+      set them, and an account can be blocked from the app for abusing this. If you see a name
+      that should not be there, email the address at the bottom of this page. You can delete your
+      account and everything in it at any time — see
+      <a href="./delete.html">Delete your account</a>.
+    </p>
+
     <h2>Analytics</h2>
     <p>
       Arrows uses <strong>Google Firebase Analytics</strong> to understand how the game is played
       in aggregate — for example, which levels people get stuck on. The events the app sends are:
-      starting a level, completing one, failing one, using a hint, and whether an ad was requested
-      and watched. Each carries only game details such as a level number, a time, or a star count.
+      starting a level, completing one, failing one, using a hint, whether an ad was requested
+      and watched, and — if you use the leaderboard — signing in, setting or changing a display
+      name, the one-off upload of existing times, and deleting an account. Each carries only game
+      details such as a level number, a time, or a star count. Your display name is never sent as
+      an analytics event.
     </p>
     <p>
       Firebase also collects standard device and app information automatically (app version,
-      device model, coarse region, OS version) and assigns a random app-instance ID. Arrows never
-      sends your name, email, contacts, location, photos, or the contents of your device, because
-      it never has access to them in the first place.
+      device model, coarse region, OS version) and assigns a random app-instance ID. Analytics is
+      keyed to that random ID, not to your account, so it is not linked to your display name or
+      your sign-in. Arrows never sends your contacts, location, photos, or the contents of your
+      device, because it never has access to them in the first place.
     </p>
 
     <h2>Advertising</h2>
@@ -161,6 +215,8 @@
     </p>
     <ul>
       <li>Firebase Analytics — <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
+      <li>Firebase Authentication and Cloud Firestore — the sign-in and the leaderboard, same <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a></li>
+      <li>Google Sign-In — used only to confirm who you are when you choose to sign in</li>
       <li>Google AdMob — <a href="https://support.google.com/admob/answer/6128543">how Google uses data in AdMob</a></li>
     </ul>
     <p>
@@ -178,6 +234,14 @@
 
     <h2>Your control over your data</h2>
     <ul>
+      <li>
+        <strong>Delete your account and everything in it</strong> — Settings → Delete account in
+        the app, or by email if you have already uninstalled. Full details on
+        <a href="./delete.html">Delete your account</a>.
+      </li>
+      <li>You never have to sign in at all. The whole game works without an account.</li>
+      <li>Signing out leaves your progress on the phone untouched.</li>
+      <li>Your display name can be changed from Settings, twice per 30 days.</li>
       <li>Uninstalling the app deletes everything stored on your device.</li>
       <li>Reminders, sound and haptics can be turned off in the app's Settings at any time.</li>
       <li>Ad personalisation can be limited or reset under <strong>Android Settings → Google → Ads</strong>.</li>
@@ -197,7 +261,9 @@
     </p>
 
     <footer>
-      Arrows — <a href="./">back to app info</a> · <a href="./support.html">Support</a>
+      Arrows — <a href="./">back to app info</a> ·
+      <a href="./delete.html">Delete your account</a> ·
+      <a href="./support.html">Support</a>
     </footer>
   </div>
 </body>
