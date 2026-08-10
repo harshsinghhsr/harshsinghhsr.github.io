@@ -82,13 +82,14 @@
   <div class="wrap">
     <a class="back" href="./">&larr; Arrows</a>
     <h1>Privacy Policy</h1>
-    <div class="meta">Arrows · Last updated August 9, 2026</div>
+    <div class="meta">Arrows · Last updated August 10, 2026</div>
 
     <div class="card">
-      <strong>In short:</strong> your puzzle progress lives on your phone and is never uploaded.
-      There is <strong>one</strong> optional feature that involves an account: the leaderboard,
-      which asks you to sign in with Google so your times can be shown next to a name you choose.
-      Everything else works signed out, and nothing is sent until you ask for it. Beyond that the
+      <strong>In short:</strong> your puzzle progress lives on your phone, and the whole game
+      works signed out. There is <strong>one</strong> optional feature that involves an account:
+      the leaderboard, which asks you to sign in with Google so your times can be shown next to a
+      name you choose. Signing in also keeps a private copy of your progress in your account, so
+      a new phone does not mean starting again. Nothing is sent until you sign in. Beyond that the
       app uses Firebase Analytics to count how levels are going and AdMob for the optional "watch
       an ad for an extra heart" video. Everything below spells out exactly what each one sees.
     </div>
@@ -107,10 +108,10 @@
 
     <h2>What is stored on your device</h2>
     <p>
-      Your progress is saved locally on your phone and nowhere else: which levels you've
-      finished, stars, best times, your streak and freeze tokens, achievements, and your settings
-      (sound, haptics, reduced motion, reminders, theme). This stays on the device even if you
-      sign in. Signing in does not upload your save, and signing out does not delete it.
+      Your progress is saved on your phone: which levels you've finished, stars, best times,
+      your streak and freeze tokens, achievements, and your settings (sound, haptics, reduced
+      motion, reminders, theme). All of it works with no account and nothing leaves the device
+      until you sign in.
     </p>
     <p>
       Uninstalling the app removes all of this. If Android's own backup feature is turned on for
@@ -141,13 +142,24 @@
       </li>
       <li>
         <strong>Your times and totals.</strong> Your best time on a board, and how many levels
-        and stars you have, so you can be ranked. Nothing else about your play is uploaded.
+        and stars you have, so you can be ranked.
+      </li>
+      <li>
+        <strong>A saved copy of your progress.</strong> Once you are signed in, the levels you
+        have finished, your stars and your best times are also kept in your account, so that
+        reinstalling the app or moving to a new phone does not lose them. Only you can read it.
+        It is not shown to other players and it is not part of any leaderboard. If the app finds
+        both a saved copy and progress already on the phone, it asks you which one to keep rather
+        than choosing for you. The dates you played on are saved too, so your streak survives a
+        new phone; those are combined rather than replaced, so you never lose a day either way.
+        Your settings stay on the device.
       </li>
     </ul>
     <p>
       This is stored in Google Cloud Firestore under the account identifier. It is sent over
       HTTPS. It is not sold, not shared with advertisers, and not used to build a profile of you.
-      The only place it is shown is the leaderboard itself.
+      Your name and your times are shown on the leaderboard; your saved progress is shown to
+      nobody but you.
     </p>
     <p>
       If you sign in for the first time on a phone you have already been playing on, your
@@ -241,6 +253,7 @@
       </li>
       <li>You never have to sign in at all. The whole game works without an account.</li>
       <li>Signing out leaves your progress on the phone untouched.</li>
+      <li>The saved copy of your progress is deleted with your account.</li>
       <li>Your display name can be changed from Settings, twice per 30 days.</li>
       <li>Uninstalling the app deletes everything stored on your device.</li>
       <li>Reminders, sound and haptics can be turned off in the app's Settings at any time.</li>
