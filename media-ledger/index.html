@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Media Ledger for Telegram Web</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1a1c20;
+    --ink-muted: #565b63;
+    --bg: #ffffff;
+    --surface: #f6f6f4;
+    --border: #e7e6e1;
+    --accent: #7a8f1f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+  }
+  a { color: var(--accent); }
+  h1 {
+    font-size: 28px;
+    letter-spacing: -0.5px;
+    margin: 0 0 4px;
+  }
+  .meta {
+    color: var(--ink-muted);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    font-size: 17px;
+    margin-top: 36px;
+    margin-bottom: 8px;
+    letter-spacing: -0.2px;
+  }
+  p, li {
+    font-size: 15px;
+    color: var(--ink);
+  }
+  ul { padding-left: 20px; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin: 24px 0;
+    font-size: 14.5px;
+  }
+  .back {
+    display: inline-block;
+    margin-bottom: 28px;
+    font-size: 14px;
+    text-decoration: none;
+  }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--ink-muted);
+    font-size: 13px;
+  }
+  code {
+    background: var(--surface);
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">&larr; Projects</a>
+    <h1>Media Ledger for Telegram Web</h1>
+    <div class="meta">Chrome extension · saves media from your open Telegram Web chat</div>
+
+    <div class="card">
+      Telegram Web saves one file at a time, through a menu, with a name like
+      <code>document_2026-09-06_14-22-01.pdf</code>. Media Ledger puts a save control on every
+      photo, video, voice note and document in the conversation you have open, and adds a panel
+      that saves many of them at once with real progress and names taken from the message itself.
+    </div>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Finds photos, videos, GIFs, round video notes, music, voice messages and documents in the open conversation</li>
+      <li>Adds a one-click save control to each item, so you never have to match a file in a list against a message on screen</li>
+      <li>A panel with type filters, multi-selection, size totals and per-item progress</li>
+      <li>Names files from the message caption or the real document name instead of a timestamp</li>
+      <li>Cancel any download while it is transferring</li>
+      <li>Runs entirely in your browser — no account, no server, no analytics</li>
+    </ul>
+
+    <h2>Scope and limits</h2>
+    <ul>
+      <li>Works on Telegram Web K (<code>web.telegram.org/k/</code>); Web A is not supported yet</li>
+      <li>Saves media your session has already loaded in the chat you have open</li>
+      <li>Requires Chrome 127 or newer</li>
+      <li>You are responsible for having the rights to retain anything you save</li>
+    </ul>
+
+    <h2>Independence</h2>
+    <p>
+      This project is independent and is not affiliated with, endorsed by, or sponsored by
+      Telegram. "Telegram" is a trademark of its respective owner and is used here only to
+      describe what the extension works with.
+    </p>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a> · <a href="./support.html">Support</a> ·
+      <a href="mailto:harshsinghhsr23@gmail.com">harshsinghhsr23@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
