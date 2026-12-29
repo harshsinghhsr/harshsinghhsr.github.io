@@ -83,7 +83,7 @@
   <div class="wrap">
     <a class="back" href="./">&larr; Media Downloader</a>
     <h1>Privacy Policy</h1>
-    <div class="meta">Media Downloader for Telegram Web · Last updated September 6, 2026</div>
+    <div class="meta">Media Downloader for Telegram Web · Last updated December 29, 2026</div>
 
     <div class="card">
       <strong>In short:</strong> Media Downloader runs entirely inside your own browser. It has no
@@ -139,6 +139,12 @@
         <strong><code>downloads</code></strong> — required to write a saved file to your
         computer's downloads folder.
       </li>
+      <li>
+        <strong><code>storage</code></strong> — required to remember, on your own computer, how
+        many files you have saved, the dates of up to seven recent days you saved on, and your
+        answer to the request for a store rating. This decides when to ask for a rating and when
+        to stop asking.
+      </li>
     </ul>
     <p>
       The extension requests no other permissions. It does not use the tabs, history, cookies,
@@ -148,8 +154,22 @@
     <h2>Where your data is stored</h2>
     <p>
       Files you save are written to your computer's downloads folder by Chrome, in the location
-      you have configured. The extension keeps no database, no cloud storage, and no record of
-      what you have downloaded. Closing the panel discards its in-memory list.
+      you have configured. The extension keeps no cloud storage and no record of which files
+      you have downloaded. Closing the panel discards its in-memory list.
+    </p>
+    <p>
+      The save count, dates and rating answer described above are kept in Chrome's local
+      extension storage on your computer. They contain no file names, chats or messages, are
+      never sent anywhere, and are deleted when you remove the extension.
+    </p>
+
+    <h2>Pages the extension can open</h2>
+    <p>
+      If you choose "Report a problem", a GitHub issue form opens with the extension version,
+      your browser language and your browser version filled in; nothing is submitted unless you
+      submit it. If you choose to rate the extension, its Chrome Web Store page opens. When you
+      remove the extension, Chrome opens our support page, with the extension version in the
+      address.
     </p>
 
     <h2>Remote code</h2>
