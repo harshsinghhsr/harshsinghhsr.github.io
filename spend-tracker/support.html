@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Help — Spend Tracker</title>
+<meta name="description" content="Help for the Spend Tracker Chrome extension: signing in, syncing, robot checks and categories." />
+<link rel="icon" href="./icon.png" />
+<style>
+  :root { color-scheme: light; --ink: #1a1c20; --ink-muted: #565b63; --bg: #ffffff; --surface: #f1f5f6; --border: #dfe6e8; --accent: #0e6f7c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  a { color: var(--accent); }
+  h1 { font-size: 28px; letter-spacing: -0.5px; margin: 0 0 4px; }
+  .meta { color: var(--ink-muted); font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 17px; margin: 36px 0 8px; letter-spacing: -0.2px; }
+  p, li { font-size: 15px; }
+  ul, ol { padding-left: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin: 24px 0; font-size: 14.5px; }
+  .back { display: inline-block; margin-bottom: 28px; font-size: 14px; text-decoration: none; }
+  .shot { display: block; width: 100%; height: auto; border-radius: 14px; margin: 28px 0; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--ink-muted); font-size: 13px; }
+  code { background: var(--surface); padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./">&larr; Spend Tracker</a>
+    <h1>Help</h1>
+    <div class="meta">Spend Tracker</div>
+    <div class="card">
+      Something not working? Write to <a href="mailto:harshsinghhsr23@gmail.com">harshsinghhsr23@gmail.com</a>. At the bottom of the extension's page, open
+      <strong>Something looks wrong?</strong>, click <strong>Make report</strong>, and paste the report into your email.
+      It contains no orders, shops, amounts or personal details.
+    </div>
+    <h2>An app says "Not signed in"</h2>
+    <p>Click <strong>Sign in</strong> next to it. The app's own website opens. Sign in there, then come back to Spend Tracker. Swiggy and Instamart use the same account, so you sign in once for both.</p>
+    <h2>It mentions a robot check</h2>
+    <p>The site wants to check that you are a person. Open the site yourself, do what it asks, then sync again. Spend Tracker never tries to get around these checks.</p>
+    <h2>The site asked us to slow down</h2>
+    <p>Wait an hour, then sync again. The orders already read are saved.</p>
+    <h2>An item is in the wrong category</h2>
+    <p>Under <strong>Most ordered</strong>, choose the right category next to the item. It is remembered.</p>
+    <h2>Why are category amounts marked ≈?</h2>
+    <p>The order lists do not show a price for each item, so an order's total is split evenly over its items. The totals themselves are exact.</p>
+    <h2>My total looks too high or too low</h2>
+    <p>Only delivered orders are added. Refunds made after delivery are not subtracted. An order whose amount could not be read is marked as a problem and not added.</p>
+    <h2>How do I delete my data?</h2>
+    <p>Remove Spend Tracker from Chrome. Everything it saved is deleted with it. Export a CSV first if you want to keep a copy.</p>
+    <h2>Requirements</h2>
+    <p>Chrome 123 or newer, on a computer.</p>
+
+    <footer>
+      Spend Tracker · <a href="./">About</a> · <a href="./support.html">Help</a> · <a href="./privacy.html">Privacy</a><br />
+      An independent project. Not affiliated with, endorsed by or sponsored by Zomato, Swiggy, Instamart, Blinkit or Zepto.
+    </footer>
+  </div>
+</body>
+</html>

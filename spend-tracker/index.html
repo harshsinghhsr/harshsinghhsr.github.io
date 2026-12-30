@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Spend Tracker: see what you spend on food and grocery orders</title>
+<meta name="description" content="Free Chrome extension that adds up your food and grocery orders and shows them as charts. Everything stays in your browser." />
+<link rel="icon" href="./icon.png" />
+<style>
+  :root { color-scheme: light; --ink: #1a1c20; --ink-muted: #565b63; --bg: #ffffff; --surface: #f1f5f6; --border: #dfe6e8; --accent: #0e6f7c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  a { color: var(--accent); }
+  h1 { font-size: 28px; letter-spacing: -0.5px; margin: 0 0 4px; }
+  .meta { color: var(--ink-muted); font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 17px; margin: 36px 0 8px; letter-spacing: -0.2px; }
+  p, li { font-size: 15px; }
+  ul, ol { padding-left: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; margin: 24px 0; font-size: 14.5px; }
+  .back { display: inline-block; margin-bottom: 28px; font-size: 14px; text-decoration: none; }
+  .shot { display: block; width: 100%; height: auto; border-radius: 14px; margin: 28px 0; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--ink-muted); font-size: 13px; }
+  code { background: var(--surface); padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">&larr; Projects</a>
+    <h1>Spend Tracker</h1>
+    <div class="meta">Chrome extension · what you spend on food and grocery orders</div>
+    <div class="card">
+      Spend Tracker is a free Chrome extension that reads your own order history from Zomato, Swiggy, Instamart, Blinkit
+      and Zepto, adds it up, and shows it on one page. It runs entirely in your browser, with no account and no server.
+    </div>
+    <img class="shot" src="./screenshot.png" width="1280" height="800" alt="Spend Tracker's page with the total spent, a chart of each month and the spend per app. The orders shown are made up." />
+    <h2>What it shows</h2>
+    <ul>
+      <li>Your total, average order, highest month and biggest order</li>
+      <li>Spending by month or day, by category and by app</li>
+      <li>What you order most, where, and when</li>
+      <li>Every order in one list you can search and export as CSV</li>
+    </ul>
+    <h2>How to use it</h2>
+    <ol>
+      <li>Click the Spend Tracker button in Chrome's toolbar and read the short notice.</li>
+      <li>Click <strong>Sign in</strong> next to an app, and sign in on that app's own website.</li>
+      <li>Come back to Spend Tracker. Your orders load by themselves.</li>
+    </ol>
+    <h2>Is it private?</h2>
+    <p>Yes. Your orders stay in your browser and are never sent to the developer or anyone else. The extension can only read; it cannot order or pay. See the <a href="./privacy.html">privacy policy</a>.</p>
+
+    <footer>
+      Spend Tracker · <a href="./">About</a> · <a href="./support.html">Help</a> · <a href="./privacy.html">Privacy</a><br />
+      An independent project. Not affiliated with, endorsed by or sponsored by Zomato, Swiggy, Instamart, Blinkit or Zepto.
+    </footer>
+  </div>
+</body>
+</html>
